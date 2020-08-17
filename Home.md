@@ -18,8 +18,8 @@ v2: https://www.mail-archive.com/qemu-devel@nongnu.org/msg624877.html
 v3: https://www.mail-archive.com/qemu-devel@nongnu.org/msg642000.html
 v4: https://www.mail-archive.com/qemu-devel@nongnu.org/msg655118.html
 
-Current version v5 of the patches is under review, you can see it here:
-https://www.mail-archive.com/qemu-devel@nongnu.org/msg682429.html
+Current version v8 of the patches is under review, you can see it here:
+https://www.mail-archive.com/qemu-devel@nongnu.org/msg727007.html
 
 For upstream project wiki please visit:
 https://wiki.qemu.org/Features/MultiProcessQEMU
