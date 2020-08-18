@@ -1,6 +1,6 @@
 QEMU multi-process
 
-Current branch for Qemu multi-process is _multi-process-qemu-v0.8_.
+Current branch for Qemu multi-process is **_multi-process-qemu-v0.8_**.
 To build support for multi-process, use --enable-mpqemu option when running ./configure.
 
 Please refer to docs/qemu-multiprocess.txt for more details on how to run and configure.
